@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpamDetector", "SpamDetector\SpamDetector.csproj", "{DE1E3AF1-98C0-4E0B-BC34-566F723BEBAE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MLModel1_ConsoleApp1", "MLModel1_ConsoleApp1\MLModel1_ConsoleApp1.csproj", "{03D8A5E7-F6C4-F22C-3862-9D520081ADA5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE1E3AF1-98C0-4E0B-BC34-566F723BEBAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE1E3AF1-98C0-4E0B-BC34-566F723BEBAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE1E3AF1-98C0-4E0B-BC34-566F723BEBAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE1E3AF1-98C0-4E0B-BC34-566F723BEBAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{03D8A5E7-F6C4-F22C-3862-9D520081ADA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{03D8A5E7-F6C4-F22C-3862-9D520081ADA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{03D8A5E7-F6C4-F22C-3862-9D520081ADA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{03D8A5E7-F6C4-F22C-3862-9D520081ADA5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BE1A460F-967A-4F1B-8AAC-552111817E9D}
+	EndGlobalSection
+EndGlobal
